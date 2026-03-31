@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: smsservice
+  datasource:
+    url: jdbc:postgresql://localhost:5432/collegeattendance
+    username: postgres
+    password: 1234
+  jpa:
+    hibernate:
+      ddl-auto: update
+server:
+  port: 8080
+  address: 0.0.0.0
+ 
+twilio:
+  account:
+    sid: YOUR_NEW_SID
+  auth:
+    token: YOUR_NEW_TOKEN
+  phone:
+    number: "+19599911699"
+
+app:
+  download:
+    url: http://10.10.10.110:8080/download
